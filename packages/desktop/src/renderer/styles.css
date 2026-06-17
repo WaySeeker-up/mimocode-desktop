@@ -1,0 +1,21 @@
+/* 窗口拖动区域 */
+[data-tauri-drag-region],
+.titlebar-drag-region {
+  -webkit-app-region: drag;
+}
+
+/* 按钮和交互元素不可拖动 */
+button,
+a,
+input,
+select,
+textarea,
+[data-component="button"],
+[data-component="icon-button"] {
+  -webkit-app-region: no-drag;
+}
+
+/* 启动页面样式 */
+.loading-screen {
+  -webkit-app-region: drag;
+}

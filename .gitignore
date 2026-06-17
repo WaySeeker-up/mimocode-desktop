@@ -1,0 +1,74 @@
+﻿# 依赖包
+node_modules/
+/dist
+/release
+/out
+
+# 运行时数据与 SQLite 数据库
+*.sqlite
+*.sqlite-journal
+*.db
+*.local
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# 敏感环境变量
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 系统生成文件
+.DS_Store
+Thumbs.db
+
+# 编译缓存与构建输出
+.eslintcache
+*.tsbuildinfo
+
+# 工作区
+.worktrees
+.sst
+.idea
+.vscode
+.codex
+*~
+playground
+tmp
+ts-dist
+.turbo
+**/.serena
+.serena/
+/result
+refs
+Session.vim
+/opencode.json
+a.out
+target
+.scripts
+.direnv/
+
+# 本地开发文件
+opencode-dev
+UPCOMING_CHANGELOG.md
+logs/
+*.bun-build
+.tsbuildinfo
+.dev-home/
+
+# 本地 Agent 状态
+.claude/
+*.pid
+.mimo-worktrees
+.mimocode/
+
+# 实验产物
+experiment/*.log
+experiment/last-outcome.json
+/experiment
+
+# 生成文件
+*.gen.ts
