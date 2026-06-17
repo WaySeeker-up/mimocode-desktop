@@ -57,8 +57,8 @@
 
 ### 2. 本地开发与构建
 `ash
-# 1. 克隆仓库 (请将 yourname 替换为您的 GitHub 用户名)
-git clone https://github.com/yourname/mimocode-desktop.git
+# 1. 克隆仓库
+git clone https://github.com/WaySeeker-up/mimocode-desktop.git
 cd mimocode-desktop
 
 # 2. 安装项目依赖
