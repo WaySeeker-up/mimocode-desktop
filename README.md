@@ -9,6 +9,7 @@
 </p>
 
 ---
+<img width="1601" height="1038" alt="ScreenShot_2026-06-17_180037_852" src="https://github.com/user-attachments/assets/6ba9e95c-f74c-4b67-855b-1973091ac24d" />
 
 ## 📌 项目简介
 
@@ -30,9 +31,7 @@
 
 ## 🎨 Logo 设计寓意
 
-<p align="center">
-  <img src="./logo.png" width="160" alt="MiMoCode Desktop Logo" />
-</p>
+<img width="512" height="512" alt="512x512" src="https://github.com/user-attachments/assets/85354d4a-347b-41e4-bfab-67ebf257ab8d" />
 
 本项目的 Logo 采用了独特的 3D 双色拼接实体设计：
 - **左半边（银白色）**：传承自 OpenCode 经典的精细蓝图与高光质感。
@@ -56,7 +55,7 @@
 - 请确保已安装 Bun。
 
 ### 2. 本地开发与构建
-`ash
+ bash
 # 1. 克隆仓库
 git clone https://github.com/WaySeeker-up/mimocode-desktop.git
 cd mimocode-desktop
