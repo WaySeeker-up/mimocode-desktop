@@ -31,7 +31,7 @@
 
 ## 🎨 Logo 设计寓意
 
-<img width="512" height="512" alt="512x512" src="https://github.com/user-attachments/assets/85354d4a-347b-41e4-bfab-67ebf257ab8d" />
+<img width="128" height="128" alt="128x128" src="https://github.com/user-attachments/assets/807ece4c-ed5e-4488-a7fb-316ae2a232e1" />
 
 本项目的 Logo 采用了独特的 3D 双色拼接实体设计：
 - **左半边（银白色）**：传承自 OpenCode 经典的精细蓝图与高光质感。
